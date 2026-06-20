@@ -1,0 +1,36 @@
+# ── Secrets ───────────────────────────
+.env
+*.json
+!package.json
+
+# ── Python ────────────────────────────
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# ── dbt ───────────────────────────────
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+dbt_project/profiles.yml
+
+# ── Airflow ───────────────────────────
+airflow/logs/
+airflow/plugins/__pycache__/
+
+# ── Data files ────────────────────────
+data/
+*.csv
+*.parquet
+*.json
+
+# ── OS ────────────────────────────────
+.DS_Store
+Thumbs.db
